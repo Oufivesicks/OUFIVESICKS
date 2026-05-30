@@ -6,11 +6,11 @@
   <title>OUFIVESICKS</title>
 </head>
 
-<hr/>
+<hr color="#093cd5"/>
 <p>
   <a href="https://www.instagram.com/oufivesicks/" target="_blank"><center><img src="Oufivesicks.jpg" height="50" width="50"><font color="black" face="Algerian" size="150">OUFIVESICKS</font><img src="Oufivesicks.jpg" height="50" width="50"></center></a>
 </p>
-<hr color="orange"/>
+<hr color="#093cd5"/>
 <br/>
 
 <body bgcolor="#1bebee">
@@ -28,7 +28,7 @@
 <img src="Oufivesicks9.jpg" height="200" width="200"></center></p>
 <br/>
 <p><font face="Comic Sans MS" size="5">And although we have the dopest 5-panels in the kasi we also have the coolest Skullies(skull-cap) to rock fashion with</font></p>
-<img src="Oufivesicks skullcap.jpg" height="200" width="200">
+<center><img src="Oufivesicks skullcap.jpg" height="200" width="200"></center>
 
 </body>
 </html>
