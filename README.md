@@ -6,14 +6,14 @@
   <title>OUFIVESICKS</title>
 </head>
 
-<hr color="093cd5"/>
+<hr color="#093cd5"/>
 <p>
   <a href="https://www.instagram.com/oufivesicks/" target="_blank"><center><img src="Oufivesicks.jpg" height="50" width="50"><font color="black" face="Algerian" size="150">OUFIVESICKS</font><img src="Oufivesicks.jpg" height="50" width="50"></center></a>
 </p>
-<hr color="093cd5"/>
+<hr color="#093cd5"/>
 <br/>
 
-<body bgcolor="1bebee">
+<body style=""background-color:#1bebee">
 <p><center><font face="Castellar" size="5">From <b><i>Kroonstad-Mozolo-Maokeng</i></b> to the streets that rock fashion
 <br/>
 !!!!!Introducing OUFIVESICKS!!!!!</font></center></p>
