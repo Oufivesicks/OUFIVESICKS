@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html>
 <head google758f903dddca4cbf.html >
   <meta charset="UTF-8">
@@ -7,7 +6,7 @@
   <title>OUFIVESICKS</title>
 </head>
 
-<hr color="orange"/>
+<hr/>
 <p>
   <a href="https://www.instagram.com/oufivesicks/" target="_blank"><center><img src="Oufivesicks.jpg" height="50" width="50"><font color="black" face="Algerian" size="150">OUFIVESICKS</font><img src="Oufivesicks.jpg" height="50" width="50"></center></a>
 </p>
