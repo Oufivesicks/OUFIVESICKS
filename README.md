@@ -1,4 +1,5 @@
 # OUFIVESICKS
+<!DOCTYPE html>
 <head google758f903dddca4cbf.html >
 <link rel="icon" href="/blob/main/favicon.jpg"/>
 <title>OUFIVESICKS</title>
