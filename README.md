@@ -1,12 +1,17 @@
 # OUFIVESICKS
 <!DOCTYPE html>
+<html>
 <head google758f903dddca4cbf.html >
-<link rel="icon" href="/blob/main/favicon.jpg"/>
-<title>OUFIVESICKS</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpg" "href="favicon.jpg"/>
+  <title>OUFIVESICKS</title>
 </head>
 
 <hr color="orange"/>
-<p><a href="https://www.instagram.com/oufivesicks/" target="_blank"><center><img src="Oufivesicks.jpg" height="50" width="50"><font color="black" face="Algerian" size="150">OUFIVESICKS</font><img src="Oufivesicks.jpg" height="50" width="50"></center></a></p>
+<p>
+  <a href="https://www.instagram.com/oufivesicks/" target="_blank"><center><img src="Oufivesicks.jpg" height="50" width="50"><font color="black" face="Algerian" size="150">OUFIVESICKS</font><img src="Oufivesicks.jpg" height="50" width="50"></center></a>
+</p>
 <hr color="orange"/>
 <br/>
 
