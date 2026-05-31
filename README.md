@@ -31,7 +31,7 @@
 <p><center><img src="Oufivesicks skullcap.jpg" height="200" width="200"></center></p>
 
 Order & Contact Details:
-<form action="" method"GET" enctype="multipart/form-data">
+<form method="GET" enctype="multipart/form-data">
   
   <label for="name">Name & Surname:</label>
   <input type="text" id="name" placeholder="Enter Your Name & Surname" required><br><br>
