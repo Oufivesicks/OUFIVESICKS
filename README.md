@@ -44,10 +44,10 @@
   <input type="text" id="address" placeholder="Enter Your Address"><br><br>
 
    <label for="quantity">Quantity:</label>
-  <input type="quantity" id="quantity" min="1" max="5" required><br><br>
+  <input type="number" id="quantity" min="1" max="5" value="1" required><br><br>
 
-  <label for="textarea">Comment:</label>
-  <input type="textarea" id="textarea" rows="5" cols=""><br><br>
+  <label for="comment">Comment:</label>
+  <textarea id="comment" rows="5" cols="20"></textarea><br><br>
 </form>
 
 </body>
