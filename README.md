@@ -30,7 +30,10 @@
 <p><font face="Comic Sans MS" size="5">And although we have the dopest 5-panels in the kasi we also have the coolest Skullies(skull-cap) to rock fashion with</font></p>
 <p><center><img src="Oufivesicks skullcap.jpg" height="200" width="200"></center></p>
 
-<p style="font-size:50"><b>Order & Contact Details:</b></p>
+<hr style="background-color: darkblue"/>
+<p style="font-size:150"><b>Order & Contact Details:</b></p>
+<hr style="background-color: darkblue"/>
+
 <form method="GET" enctype="multipart/form-data">
   
   <label for="name">Name & Surname:</label>
