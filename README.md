@@ -49,7 +49,7 @@
   <input type="number" id="quantity" min="1" max="5" value="1" required><br><br>
 
   <label for="comment">Comment:</label>
-  <textarea id="comment" rows="5" cols="20"></textarea><br><br>
+  <textarea id="comment" rows="3" cols="20"></textarea><br><br>
 
   <button type="reset" style="font-size:6">Reset</button>  <button type="submit" style="font-size:6">Place Order</button>
 </form>
