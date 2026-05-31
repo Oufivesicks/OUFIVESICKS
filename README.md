@@ -31,7 +31,7 @@
 <p><center><img src="Oufivesicks skullcap.jpg" height="200" width="200"></center></p>
 
 <hr style="background-color: darkblue"/>
-<p style="font-size:150"><b>Order & Contact Details:</b></p>
+<center><p style="font-size: 150"><b>Order & Contact Details:</b></p></center>
 <hr style="background-color: darkblue"/>
 
 <form method="GET" enctype="multipart/form-data">
