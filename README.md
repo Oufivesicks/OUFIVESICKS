@@ -31,6 +31,9 @@
 <p><center><img src="Oufivesicks skullcap.jpg" height="200" width="200"></center></p>
 
 <form>
+
+Order & Contact Details
+  
   <label for="name">Name & Surname:</label>
   <input type="text" id="name" placeholder="Enter Your Name & Surname" required><br><br>
 
@@ -48,6 +51,8 @@
 
   <label for="comment">Comment:</label>
   <textarea id="comment" rows="5" cols="20"></textarea><br><br>
+
+  <button type="reset" style="font-size:6">Reset</button><button type="submit" style="font-size:6">Place Order</button>
 </form>
 
 </body>
