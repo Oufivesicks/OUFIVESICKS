@@ -6,14 +6,14 @@
   <title>OUFIVESICKS</title>
 </head>
 
-<hr color="#093cd5"/>
+<hr style="background-color: darkblue"/>
 <p>
   <a href="https://www.instagram.com/oufivesicks/" target="_blank"><center><img src="Oufivesicks.jpg" height="50" width="50"><font color="black" face="Algerian" size="150">OUFIVESICKS</font><img src="Oufivesicks.jpg" height="50" width="50"></center></a>
 </p>
-<hr color="#093cd5"/>
+<hr style="background-color: darkblue"/>
 <br/>
 
-<body style=""background-color: lightblue">
+<body style="background-color: lightblue">
 <p><center><font face="Castellar" size="5">From <b><i>Kroonstad-Mozolo-Maokeng</i></b> to the streets that rock fashion
 <br/>
 !!!!!Introducing OUFIVESICKS!!!!!</font></center></p>
@@ -30,21 +30,20 @@
 <p><font face="Comic Sans MS" size="5">And although we have the dopest 5-panels in the kasi we also have the coolest Skullies(skull-cap) to rock fashion with</font></p>
 <p><center><img src="Oufivesicks skullcap.jpg" height="200" width="200"></center></p>
 
-<form>
-
-Order & Contact Details
+Order & Contact Details:
+<form action="" method"GET" enctype="multipart/form-data">
   
   <label for="name">Name & Surname:</label>
   <input type="text" id="name" placeholder="Enter Your Name & Surname" required><br><br>
 
   <label for="phone">Phone Number:</label>
-  <input type="tel" id="phone" placeholder="012 345 6789" pattern="0[0-9]{2}[0-9]{3}[0-9]{4}" min="10" max="10" required><br><br>
+  <input type="tel" id="phone" placeholder="012 345 6789" pattern="0[0-9]{2}[0-9]{3}[0-9]{4}" minlength="10" maxlength="10" required><br><br>
 
    <label for="email">Email:</label>
   <input type="email" id="email" placeholder="youremail@gmail.com"><br><br>
 
    <label for="Address">Address:</label>
-  <input type="text" id="address" placeholder="Enter Your Address"><br><br>
+  <input type="text" id="address" placeholder="Enter Your Address" required><br><br>
 
    <label for="quantity">Quantity:</label>
   <input type="number" id="quantity" min="1" max="5" value="1" required><br><br>
@@ -52,7 +51,7 @@ Order & Contact Details
   <label for="comment">Comment:</label>
   <textarea id="comment" rows="5" cols="20"></textarea><br><br>
 
-  <button type="reset" style="font-size:6">Reset</button><button type="submit" style="font-size:6">Place Order</button>
+  <pre><button type="reset" style="font-size:6">Reset</button>                                                                           <button type="submit" style="font-size:6">Place Order</button></pre>
 </form>
 
 </body>
