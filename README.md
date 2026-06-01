@@ -54,7 +54,7 @@
   <label for="comment">Comment:</label>
   <textarea id="comment" rows="3" cols="20"></textarea><br><br>
 
-  <button type="reset" style="font-size:6">Reset</button>  <button type="submit" style="font-size:6">Place Order</button>
+  <input type="reset" style="font-size:6">  <input type="submit" style="font-size:6">
 </form>
 
 </body>
