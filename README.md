@@ -2,7 +2,7 @@
 <head google758f903dddca4cbf.html >
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" type="image/jpg" href="favicon.jpg">
+  <link rel="icon" type="image/ico" href="favicon.ico">
     <title>OUFIVESICKS</title>
 </head>
 
